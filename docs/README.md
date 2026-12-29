@@ -2,7 +2,7 @@
 
 A Practical Submarine Simulator that is written in Java ...
 
-<p align="center">
+<p align="left">
 	<img src="playmate.png">
 </p>
 
@@ -62,7 +62,7 @@ Neither the fundamentals of submarine operations and tactics nor characteristics
 4. The tactical view in Playmate is not yet finished.
 5. To add charts and assets edit the corresponding XML file in the data folder. Just use an existing entry in that file as a template.
 6. Due to the project size and time constraints Playmate will not be developed any further.
-7. And last but not least, Dolphin 37 & 38.
+7. I am somewhere in [this documentary](https://www.ndr.de/fernsehen/sendungen/die_nordstory/Die-Orkanfahrt-von-U-31) (NDR, in German) about the German submarine U31. If you spot me, open an issue with the timestamp :) Dolphin 37 & 38.
 
 ## Further reading
 
